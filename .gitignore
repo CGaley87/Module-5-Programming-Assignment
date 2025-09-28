@@ -1,0 +1,19 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# VS Code settings
+.vscode/
+
+# Jupyter (if you ever mix it in later)
+.ipynb_checkpoints/
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
